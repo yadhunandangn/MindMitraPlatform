@@ -1,0 +1,6 @@
+-- LoginAuth/src/main/resources/data.sql
+-- Optional seed data. With H2 + ddl-auto=update, tables are created automatically.
+-- Users are seeded via CommandLineRunner (admin/admin123). Create therapists via API.
+-- Example specialties list (no FKs):
+-- INSERT INTO therapist_profiles (full_name, bio, specialties) VALUES
+-- ('Dr. Asha Rao', 'Cognitive Behavioral Therapist', 'CBT,Anxiety,Stress');
